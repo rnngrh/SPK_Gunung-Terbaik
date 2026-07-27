@@ -41,7 +41,7 @@ Contoh kriteria yang digunakan:
 - Aksesbilitas
 - Ketersediaan Air
 
-## 💻 Teknologi yang Digunakan
+## Teknologi yang Digunakan
 
 | Teknologi | Keterangan |
 |-----------|------------|
@@ -52,9 +52,7 @@ Contoh kriteria yang digunakan:
 | JavaScript | Interaksi Website |
 
 
----
-
-## 🚀 Cara Menjalankan Project
+## Cara Menjalankan Project
 
 ### 1. Clone Repository
 
